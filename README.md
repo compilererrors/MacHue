@@ -34,7 +34,17 @@ For single-binary distribution, **Go** is a natural alternative.
 - Python 3.10 or later
 - Philips Hue Bridge on the same network
 
-## Installation
+## Install with Homebrew
+
+Homebrew installs Python and both commands. Use `machue --help` for setup or `machue-tui` for the interactive interface.
+
+```sh
+brew install compilererrors/tap/machue
+```
+
+If Homebrew asks for confirmation, check that it names `compilererrors/tap/machue` before you approve.
+
+## Install from source
 
 ```bash
 cd <path-to-machue>
